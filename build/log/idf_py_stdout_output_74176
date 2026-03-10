@@ -1,0 +1,182 @@
+Command: /home/kkk/.espressif/python_env/idf5.5_py3.13_env/bin/python /home/kkk/esp32/V551/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/kkk/esp32/ESP32/AI-led/build/AI-led.elf /home/kkk/esp32/ESP32/AI-led/build/bootloader/bootloader.elf -m '/home/kkk/.espressif/python_env/idf5.5_py3.13_env/bin/python' '/home/kkk/esp32/V551/esp-idf/tools/idf.py'
+[0;32mI (310) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (310) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (311) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (312) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (317) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (321) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (325) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (330) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (335) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (339) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x420090bc
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x158c
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2f34
+entry 0x403c8924
+[0;32mI (28) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (28) boot: compile time Mar  8 2026 21:38:17[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v0.2[0m
+[0;32mI (32) boot: efuse block revision: v1.3[0m
+[0;32mI (36) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (40) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (43) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (47) boot: Enabling RNG early entropy source...[0m
+[0;32mI (52) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (61) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (67) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (74) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (80) boot:  3 model            Unknown data     01 82 00210000 00500000[0m
+[0;32mI (87) boot: End of partition table[0m
+[0;32mI (90) esp_image: segment 0: paddr=00010020 vaddr=3c0e0020 size=1db44h (121668) map[0m
+[0;32mI (119) esp_image: segment 1: paddr=0002db6c vaddr=3fc97800 size=024ach (  9388) load[0m
+[0;32mI (121) esp_image: segment 2: paddr=00030020 vaddr=42000020 size=d15fch (857596) map[0m
+[0;32mI (274) esp_image: segment 3: paddr=00101624 vaddr=3fc99cac size=03e74h ( 15988) load[0m
+[0;32mI (277) esp_image: segment 4: paddr=001054a0 vaddr=40374000 size=1379ch ( 79772) load[0m
+[0;32mI (295) esp_image: segment 5: paddr=00118c44 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (304) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (304) boot: Disabling RNG early entropy source...[0m
+[0;32mI (314) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (314) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (315) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (317) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (321) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (325) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (329) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (334) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (339) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (344) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (349) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (354) MSPI Timing: PSRAM timing tuning index: 5[0m
+[0;32mI (357) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (361) esp_psram: Speed: 80MHz[0m
+[0;32mI (364) cpu_start: Multicore app[0m
+[0;32mI (800) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (809) cpu_start: Pro cpu start user code[0m
+[0;32mI (809) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (809) app_init: Application information:[0m
+[0;32mI (809) app_init: Project name:     AI-led[0m
+[0;32mI (813) app_init: App version:      1[0m
+[0;32mI (816) app_init: Compile time:     Mar  8 2026 21:34:08[0m
+[0;32mI (821) app_init: ELF file SHA256:  f6f745248...[0m
+[0;32mI (825) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (830) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (833) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (837) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (841) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (848) heap_init: At 3FCAE8F0 len 0003AE20 (235 KiB): RAM[0m
+[0;32mI (853) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (858) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (863) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (869) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (876) spi_flash: detected chip: gd[0m
+[0;32mI (878) spi_flash: flash io: dio[0m
+[0;33mW (881) i2s(legacy): legacy i2s driver is deprecated, please migrate to use driver/i2s_std.h, driver/i2s_pdm.h or driver/i2s_tdm.h[0m
+[0;32mI (893) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (899) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (906) main_task: Started on CPU0[0m
+[0;32mI (916) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (916) main_task: Calling app_main()[0m
+[0;32mI (1026) LVGL: Starting LVGL task[0m
+[0;32mI (1056) MIC_APP: 开始初始化麦克风应用 - ESP32-S3 + INMP441 + ESP-SR[0m
+[0;32mI (1066) MIC_APP: 固件版本: v5.5.1-dirty[0m
+[0;32mI (1066) MIC_APP: === 初始化前 内存状态 ===[0m
+[0;32mI (1066) MIC_APP: 内部SRAM剩余: 266751 bytes (260.5 KB)[0m
+[0;32mI (1066) MIC_APP: PSRAM剩余: 8351856 bytes (8156.1 KB)[0m
+[0;32mI (1076) MIC_APP: PSRAM最大连续块: 8257536 bytes (8064.0 KB)[0m
+[0;32mI (1096) MIC_APP: 已使用PSRAM: 0 bytes (0.0 KB)[0m
+[0;32mI (1096) MIC_APP: PSRAM使用率: 0.0%[0m
+[0;32mI (1096) MIC_APP: ========================[0m
+[0;32mI (1096) MIC_APP: 检测到PSRAM大小: 8388608 bytes (8.0 MB)[0m
+[0;32mI (1106) MIC_APP: PSRAM预分配策略启用，将通过预分配强制模型加载到PSRAM[0m
+[0;32mI (1106) MIC_APP: 步骤0: PSRAM分配器设置成功[0m
+[0;32mI (1116) INMP441: INMP441 initialized successfully[0m
+[0;32mI (1116) MIC_APP: 步骤1: INMP441初始化成功[0m
+[0;32mI (1126) MIC_APP: PSRAM分配成功: 音频缓冲区, 大小: 1024 bytes, 地址: 0x3c108f94, 总使用: 1024 bytes[0m
+[0;32mI (1136) MIC_APP: 步骤2: 音频缓冲区分配并验证成功[0m
+[0;32mI (1136) MIC_APP: 步骤3: 初始化ESP-SR模型[0m
+[0;32mI (1146) MODEL_LOADER: The storage free size is 23552 KB[0m
+[0;32mI (1146) MODEL_LOADER: The partition size is 5120 KB[0m
+[0;32mI (1156) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (1156) MIC_APP: 找到 2 个模型文件:[0m
+[0;32mI (1166) MIC_APP:   [0] mn5q8_cn[0m
+[0;32mI (1166) MIC_APP:   [1] wn9s_nihaoxiaozhi[0m
+[0;32mI (1166) MIC_APP: 步骤3: ESP-SR模型初始化成功[0m
+[0;32mI (1176) MIC_APP: 步骤4: 预分配PSRAM用于模型加载[0m
+[0;32mI (1176) MIC_APP: PSRAM分配成功: 模型预分配缓冲区, 大小: 3145728 bytes, 地址: 0x3c109398, 总使用: 3146752 bytes[0m
+[0;32mI (1186) MIC_APP: 步骤4: PSRAM预分配完成[0m
+[0;32mI (1196) MIC_APP: 步骤5: 初始化AFE配置[0m
+[0;32mI (1196) AFE_CONFIG: Set WakeNet Model: wn9s_nihaoxiaozhi[0m
+[0;32mI (1206) MIC_APP: AFE函数指针验证通过，接口地址: 0x3c0f714c[0m
+MC Quantized wakenet9s: wakenet9s_tts2h8v2_你好小智_3_0.630_0.635, tigger:v4, mode:0, p:0, (Dec 16 2025 14:45:55)
+[0;32mI (1246) AFE: AFE Version: (1MIC_V251128)[0m
+[0;32mI (1246) AFE: Input PCM Config: total 1 channels(1 microphone, 0 playback), sample rate:16000[0m
+[0;32mI (1256) AFE: AFE Pipeline: [input] ->  |VAD(WebRTC)| -> |WakeNet(wn9s_nihaoxiaozhi,)| -> [output][0m
+[0;32mI (1266) MIC_APP: 步骤5: AFE初始化并验证成功[0m
+[0;32mI (1266) MIC_APP: 步骤6: 查找MultiNet模型[0m
+[0;32mI (1276) MIC_APP: 步骤6: 使用MultiNet模型: mn5q8_cn[0m
+[1;31mE (1276) MIC_APP: MultiNet switch_loader_mode函数指针无效[0m
+[1;31mE (1286) MIC_APP: 步骤6: MultiNet函数指针无效 - 可能是PSRAM内存指针损坏[0m
+[1;31mE (1296) MIC_APP: 初始化失败，开始清理资源[0m
+[0;32mI (1296) MIC_APP: 开始清理麦克风应用资源[0m
+[0;32mI (1306) MIC_APP: PSRAM释放成功: 模型预分配缓冲区, 大小: 3145728 bytes, 剩余使用: 1024 bytes[0m
+[0;32mI (1316) MIC_APP: PSRAM释放成功: 音频缓冲区, 大小: 1024 bytes, 剩余使用: 0 bytes[0m
+[0;32mI (1316) MIC_APP: === 清理完成 内存状态 ===[0m
+[0;32mI (1326) MIC_APP: 内部SRAM剩余: 244483 bytes (238.8 KB)[0m
+[0;32mI (1326) MIC_APP: PSRAM剩余: 8148176 bytes (7957.2 KB)[0m
+[0;32mI (1336) MIC_APP: PSRAM最大连续块: 4980736 bytes (4864.0 KB)[0m
+[0;32mI (1336) MIC_APP: 已使用PSRAM: 0 bytes (0.0 KB)[0m
+[0;32mI (1346) MIC_APP: PSRAM使用率: 0.0%[0m
+[0;32mI (1346) MIC_APP: ========================[0m
+[0;32mI (1356) MIC_APP: 麦克风应用资源清理完成[0m
+[1;31mE (1356) hello_world: mic_app_init failed[0m
+[0;33mW (1356) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (1466) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (1566) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (1666) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (1766) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (1866) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (1966) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (2066) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (2166) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (2266) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (2366) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (2466) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (2566) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (2666) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (2766) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (2866) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (2966) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (3066) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (3166) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (3266) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (3366) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (3466) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (3566) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (3666) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (3766) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (3866) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (3966) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (4066) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (4166) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (4266) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (4366) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (4466) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (4566) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (4666) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (4766) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (4866) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (4966) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (5066) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (5166) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (5266) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (5366) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (5466) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
+[0;33mW (5566) MIC_APP: 麦克风应用未完全初始化，跳过音频采集[0m
